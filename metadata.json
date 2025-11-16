@@ -1,0 +1,5 @@
+{
+  "name": "GeoHub AI Suite",
+  "description": "A suite of tactical, low-latency geospatial tools, offering sub-10cm drone-satellite fusion, on-demand imagery APIs, orbital insights, and edge ML capabilities for industries like supply chain, agriculture, and defense.",
+  "requestFramePermissions": []
+}
